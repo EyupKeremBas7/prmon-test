@@ -1,0 +1,11 @@
+# GPU/CPU stress test scripts dependencies
+
+# Core scientific computing
+numpy>=1.24.0
+
+# Numba for CUDA JIT compilation (dummy_gpu.py, fork_gpu_gpu.py)
+numba>=0.57.0
+
+# PyTorch with CUDA support (fork_cpu_gpu.py, fork_gpu_cpu.py)
+# Install with CUDA: pip install torch --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0.0
